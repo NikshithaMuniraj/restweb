@@ -53,6 +53,7 @@ home.html
         <div class="footer">&copy; Nikshitha Gowda 26009747</div>
     </body>
 </html>
+
 home.css
 html{
     width:100%;
@@ -128,6 +129,7 @@ html{
     text-align: center;
     background-color: rgba(38, 38, 9, 0.493);
 }
+
 menu.html
 <html>
 <head>
@@ -192,6 +194,7 @@ menu.html
     <div class="footer">&copy; Nikshitha Gowda 26009747</div>
 </body>
 </html>
+
 menu.css
 body{
     height: 100%;
@@ -278,8 +281,8 @@ body{
     text-align: center;
     background-color: rgba(245, 245, 220, 0.493);
 }
-admin.html
 
+admin.html
 <html>
 <head>
     <link href="admin.css" rel="stylesheet">
@@ -332,6 +335,7 @@ admin.html
     <div class="footer">&copy; Nikshitha Gowda 26009747</div>
 </body>
 </html>
+
 admin.css
 body{
     height: 100%;
@@ -418,6 +422,7 @@ body{
     text-align: center;
     background-color: rgba(245, 245, 220, 0.493);
 }
+
 contact.html
 <html>
 <head>
@@ -456,6 +461,7 @@ contact.html
     <div class="footer">&copy; Nikshitha Gowda 26009747</div>
 </body>
 </html>
+
 contact.css
 body{
     height: 100%;
@@ -569,7 +575,7 @@ body{
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-19 074611.png>)
 ![alt text](<Screenshot 2026-12-19 074718.png>)
-![alt text](<Screenshot 2026-12-19 074739.png>)
+![alt text](<Screenshot 2026-12-19 080246.png>)
 ![alt text](<Screenshot 2026-12-19 074753.png>)
 
 ## RESULT:
