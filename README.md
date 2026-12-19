@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
+```
 home.html
 <html>
     <head>
@@ -563,6 +564,7 @@ body{
     text-align: center;
     background-color: rgba(245, 245, 220, 0.493);
 }
+```
 
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-19 074611.png>)
